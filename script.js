@@ -1,5 +1,5 @@
 const firebaseConfig = {
-    apiKey: "AIzaSyDo68fFDFRxG9OckiQQIC3JlncqbYBQMRg",
+    apiKey: "",
     authDomain: "datos-de-formulario-355e3.firebaseapp.com",
     projectId: "datos-de-formulario-355e3",
     storageBucket: "datos-de-formulario-355e3.firebasestorage.app",
